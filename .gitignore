@@ -1,0 +1,5 @@
+# Los datos personales y respaldos del navegador nunca deben versionarse.
+personal-data.json
+data/personal-data.json
+*.personal.json
+semana-clara-respaldo-*.json

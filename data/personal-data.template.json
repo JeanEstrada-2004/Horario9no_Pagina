@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "profile": {
+    "displayName": "Tu nombre visible",
+    "timezone": "America/Lima",
+    "currency": "PEN",
+    "semesterLabel": "Tu ciclo"
+  },
+  "settings": {
+    "sundayMode": "auto",
+    "sundayStartDate": "2026-01-04",
+    "sundayStartType": "home"
+  },
+  "schedule": [
+    {
+      "id": "evento-unico-01",
+      "day": 1,
+      "start": "09:17",
+      "end": "10:02",
+      "title": "Actividad de ejemplo",
+      "category": "study",
+      "layer": "primary",
+      "notes": "Reemplaza este registro con tus datos."
+    }
+  ],
+  "minimums": [
+    {"id": "fixed", "label": "Compromisos fijos"},
+    {"id": "food", "label": "Comida y agua"},
+    {"id": "hygiene", "label": "Higiene y cierre"}
+  ],
+  "meals": {
+    "breakfasts": [],
+    "dinners": [],
+    "secondChoiceHierarchy": [],
+    "sundayRules": {"market": "", "home": ""},
+    "storageRules": []
+  },
+  "finances": {
+    "monthlyIncome": 0,
+    "automaticSavings": 0,
+    "payments": [],
+    "bags": []
+  },
+  "purchases": [],
+  "exercise": {
+    "week": [],
+    "routineA": [],
+    "routineB": [],
+    "warnings": []
+  },
+  "manual": {
+    "priorities": [],
+    "blockTypes": [],
+    "rules": [],
+    "rescue": []
+  }
+}

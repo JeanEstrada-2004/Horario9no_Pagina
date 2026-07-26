@@ -1,0 +1,1264 @@
+{
+  "schemaVersion": 1,
+  "profile": {
+    "displayName": "Estudiante",
+    "timezone": "America/Lima",
+    "currency": "PEN",
+    "semesterLabel": "Ciclo de ejemplo"
+  },
+  "settings": {
+    "sundayMode": "auto",
+    "sundayStartDate": "2026-01-04",
+    "sundayStartType": "home"
+  },
+  "schedule": [
+    {
+      "id": "mon-01",
+      "day": 1,
+      "start": "06:37",
+      "end": "07:07",
+      "title": "Inicio del día e higiene",
+      "category": "care",
+      "layer": "primary",
+      "notes": "Preparación sin pantallas."
+    },
+    {
+      "id": "mon-02",
+      "day": 1,
+      "start": "07:07",
+      "end": "07:32",
+      "title": "Desayuno",
+      "category": "meals",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "mon-03",
+      "day": 1,
+      "start": "08:07",
+      "end": "09:07",
+      "title": "Traslado",
+      "category": "commute",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "mon-04",
+      "day": 1,
+      "start": "09:07",
+      "end": "13:07",
+      "title": "Prácticas formativas",
+      "category": "practice",
+      "layer": "primary",
+      "notes": "Bloque fijo de ejemplo."
+    },
+    {
+      "id": "mon-05",
+      "day": 1,
+      "start": "11:07",
+      "end": "11:17",
+      "title": "Agua y merienda",
+      "category": "meals",
+      "layer": "secondary",
+      "notes": "Actividad secundaria durante prácticas."
+    },
+    {
+      "id": "mon-06",
+      "day": 1,
+      "start": "13:07",
+      "end": "14:07",
+      "title": "Regreso",
+      "category": "commute",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "mon-07",
+      "day": 1,
+      "start": "14:07",
+      "end": "14:47",
+      "title": "Almuerzo",
+      "category": "meals",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "mon-08",
+      "day": 1,
+      "start": "15:07",
+      "end": "16:37",
+      "title": "Proyecto de investigación",
+      "category": "research",
+      "layer": "primary",
+      "notes": "Cerrar anotando el siguiente paso."
+    },
+    {
+      "id": "mon-09",
+      "day": 1,
+      "start": "17:07",
+      "end": "18:37",
+      "title": "Clase presencial A",
+      "category": "class",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "mon-10",
+      "day": 1,
+      "start": "19:07",
+      "end": "21:37",
+      "title": "Clase virtual B",
+      "category": "class",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "mon-11",
+      "day": 1,
+      "start": "19:52",
+      "end": "20:22",
+      "title": "Cena durante clase",
+      "category": "meals",
+      "layer": "secondary",
+      "notes": "Actividad superpuesta."
+    },
+    {
+      "id": "mon-12",
+      "day": 1,
+      "start": "21:37",
+      "end": "22:07",
+      "title": "Cierre e higiene",
+      "category": "care",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "mon-13",
+      "day": 1,
+      "start": "22:07",
+      "end": "22:37",
+      "title": "Conciliación del sueño",
+      "category": "sleep",
+      "layer": "primary",
+      "notes": "No iniciar tareas nuevas."
+    },
+    {
+      "id": "tue-01",
+      "day": 2,
+      "start": "06:37",
+      "end": "07:32",
+      "title": "Inicio del día y desayuno",
+      "category": "care",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "tue-02",
+      "day": 2,
+      "start": "08:07",
+      "end": "09:07",
+      "title": "Traslado",
+      "category": "commute",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "tue-03",
+      "day": 2,
+      "start": "09:07",
+      "end": "13:07",
+      "title": "Prácticas formativas",
+      "category": "practice",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "tue-04",
+      "day": 2,
+      "start": "11:07",
+      "end": "11:17",
+      "title": "Agua y merienda",
+      "category": "meals",
+      "layer": "secondary",
+      "notes": ""
+    },
+    {
+      "id": "tue-05",
+      "day": 2,
+      "start": "13:07",
+      "end": "14:47",
+      "title": "Regreso y almuerzo",
+      "category": "meals",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "tue-06",
+      "day": 2,
+      "start": "14:47",
+      "end": "15:12",
+      "title": "Fuerza breve A",
+      "category": "exercise",
+      "layer": "primary",
+      "notes": "Reducir a movilidad si hay poca energía."
+    },
+    {
+      "id": "tue-07",
+      "day": 2,
+      "start": "15:22",
+      "end": "16:22",
+      "title": "Investigación",
+      "category": "research",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "tue-08",
+      "day": 2,
+      "start": "16:37",
+      "end": "18:07",
+      "title": "Clase presencial C",
+      "category": "class",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "tue-09",
+      "day": 2,
+      "start": "18:07",
+      "end": "18:47",
+      "title": "Cena temprana",
+      "category": "meals",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "tue-10",
+      "day": 2,
+      "start": "19:07",
+      "end": "21:37",
+      "title": "Taller virtual",
+      "category": "class",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "tue-11",
+      "day": 2,
+      "start": "21:37",
+      "end": "22:07",
+      "title": "Cierre del día",
+      "category": "care",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "tue-12",
+      "day": 2,
+      "start": "22:07",
+      "end": "22:37",
+      "title": "Conciliación del sueño",
+      "category": "sleep",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "wed-01",
+      "day": 3,
+      "start": "06:37",
+      "end": "07:32",
+      "title": "Inicio del día y desayuno",
+      "category": "care",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "wed-02",
+      "day": 3,
+      "start": "08:07",
+      "end": "09:07",
+      "title": "Traslado y gestión del hogar",
+      "category": "home",
+      "layer": "primary",
+      "notes": "Sacar residuos al salir."
+    },
+    {
+      "id": "wed-03",
+      "day": 3,
+      "start": "09:07",
+      "end": "13:07",
+      "title": "Prácticas formativas",
+      "category": "practice",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "wed-04",
+      "day": 3,
+      "start": "11:07",
+      "end": "11:17",
+      "title": "Agua y merienda",
+      "category": "meals",
+      "layer": "secondary",
+      "notes": ""
+    },
+    {
+      "id": "wed-05",
+      "day": 3,
+      "start": "13:07",
+      "end": "14:47",
+      "title": "Regreso y almuerzo",
+      "category": "meals",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "wed-06",
+      "day": 3,
+      "start": "14:47",
+      "end": "15:12",
+      "title": "Caminata y movilidad",
+      "category": "exercise",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "wed-07",
+      "day": 3,
+      "start": "15:22",
+      "end": "16:37",
+      "title": "Investigación",
+      "category": "research",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "wed-08",
+      "day": 3,
+      "start": "17:07",
+      "end": "20:22",
+      "title": "Clases de la tarde",
+      "category": "class",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "wed-09",
+      "day": 3,
+      "start": "20:22",
+      "end": "21:07",
+      "title": "Cena y orden mínimo",
+      "category": "meals",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "wed-10",
+      "day": 3,
+      "start": "21:07",
+      "end": "22:07",
+      "title": "Actividad tranquila",
+      "category": "rest",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "wed-11",
+      "day": 3,
+      "start": "22:07",
+      "end": "22:37",
+      "title": "Conciliación del sueño",
+      "category": "sleep",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "thu-01",
+      "day": 4,
+      "start": "06:37",
+      "end": "07:32",
+      "title": "Inicio del día y desayuno",
+      "category": "care",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "thu-02",
+      "day": 4,
+      "start": "08:07",
+      "end": "09:07",
+      "title": "Traslado",
+      "category": "commute",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "thu-03",
+      "day": 4,
+      "start": "09:07",
+      "end": "13:07",
+      "title": "Prácticas formativas",
+      "category": "practice",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "thu-04",
+      "day": 4,
+      "start": "13:07",
+      "end": "14:47",
+      "title": "Regreso y almuerzo",
+      "category": "meals",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "thu-05",
+      "day": 4,
+      "start": "14:47",
+      "end": "15:17",
+      "title": "Fuerza breve B",
+      "category": "exercise",
+      "layer": "primary",
+      "notes": "Evitar apoyo doloroso sobre la muñeca."
+    },
+    {
+      "id": "thu-06",
+      "day": 4,
+      "start": "15:27",
+      "end": "16:27",
+      "title": "Investigación",
+      "category": "research",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "thu-07",
+      "day": 4,
+      "start": "17:07",
+      "end": "18:37",
+      "title": "Clase presencial C",
+      "category": "class",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "thu-08",
+      "day": 4,
+      "start": "19:07",
+      "end": "20:07",
+      "title": "Lavado ligero",
+      "category": "home",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "thu-09",
+      "day": 4,
+      "start": "20:22",
+      "end": "21:52",
+      "title": "Bloque académico largo",
+      "category": "study",
+      "layer": "primary",
+      "notes": "Elegir por urgencia e impacto."
+    },
+    {
+      "id": "thu-10",
+      "day": 4,
+      "start": "22:07",
+      "end": "22:37",
+      "title": "Conciliación del sueño",
+      "category": "sleep",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "fri-01",
+      "day": 5,
+      "start": "06:37",
+      "end": "07:32",
+      "title": "Inicio del día y desayuno",
+      "category": "care",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "fri-02",
+      "day": 5,
+      "start": "08:07",
+      "end": "09:07",
+      "title": "Traslado y gestión del hogar",
+      "category": "home",
+      "layer": "primary",
+      "notes": "Sacar residuos al salir."
+    },
+    {
+      "id": "fri-03",
+      "day": 5,
+      "start": "09:07",
+      "end": "13:07",
+      "title": "Prácticas formativas",
+      "category": "practice",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "fri-04",
+      "day": 5,
+      "start": "13:07",
+      "end": "14:47",
+      "title": "Regreso y almuerzo",
+      "category": "meals",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "fri-05",
+      "day": 5,
+      "start": "14:47",
+      "end": "15:12",
+      "title": "Caminata breve",
+      "category": "exercise",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "fri-06",
+      "day": 5,
+      "start": "15:22",
+      "end": "16:07",
+      "title": "Bloque académico corto",
+      "category": "study",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "fri-07",
+      "day": 5,
+      "start": "16:37",
+      "end": "20:37",
+      "title": "Clases de cierre semanal",
+      "category": "class",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "fri-08",
+      "day": 5,
+      "start": "20:37",
+      "end": "21:17",
+      "title": "Cena ligera",
+      "category": "meals",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "fri-09",
+      "day": 5,
+      "start": "21:17",
+      "end": "22:07",
+      "title": "Cierre suave",
+      "category": "rest",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "fri-10",
+      "day": 5,
+      "start": "22:07",
+      "end": "22:37",
+      "title": "Conciliación del sueño",
+      "category": "sleep",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "sat-01",
+      "day": 6,
+      "start": "07:22",
+      "end": "08:07",
+      "title": "Inicio del día y desayuno",
+      "category": "care",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "sat-02",
+      "day": 6,
+      "start": "08:37",
+      "end": "10:37",
+      "title": "Clase de fin de semana",
+      "category": "class",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "sat-03",
+      "day": 6,
+      "start": "11:07",
+      "end": "11:47",
+      "title": "Fuerza completa A/B",
+      "category": "exercise",
+      "layer": "primary",
+      "notes": "Alternar rutinas semanalmente."
+    },
+    {
+      "id": "sat-04",
+      "day": 6,
+      "start": "12:07",
+      "end": "13:37",
+      "title": "Bloque académico largo",
+      "category": "study",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "sat-05",
+      "day": 6,
+      "start": "14:37",
+      "end": "16:07",
+      "title": "Ropa y orden",
+      "category": "home",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "sat-06",
+      "day": 6,
+      "start": "16:07",
+      "end": "19:07",
+      "title": "Tiempo libre o actividad social",
+      "category": "rest",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "sat-07",
+      "day": 6,
+      "start": "19:07",
+      "end": "20:07",
+      "title": "Cena",
+      "category": "meals",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "sat-08",
+      "day": 6,
+      "start": "20:07",
+      "end": "22:07",
+      "title": "Ocio sin deuda",
+      "category": "rest",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "sat-09",
+      "day": 6,
+      "start": "22:07",
+      "end": "22:37",
+      "title": "Conciliación del sueño",
+      "category": "sleep",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "sun-market-01",
+      "day": 0,
+      "sundayType": "market",
+      "start": "08:07",
+      "end": "09:07",
+      "title": "Inicio del domingo",
+      "category": "care",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "sun-market-02",
+      "day": 0,
+      "sundayType": "market",
+      "start": "09:07",
+      "end": "12:07",
+      "title": "Mercado y traslado",
+      "category": "shopping",
+      "layer": "primary",
+      "notes": "Compras quincenales."
+    },
+    {
+      "id": "sun-market-03",
+      "day": 0,
+      "sundayType": "market",
+      "start": "12:07",
+      "end": "13:07",
+      "title": "Guardar despensa",
+      "category": "home",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "sun-market-04",
+      "day": 0,
+      "sundayType": "market",
+      "start": "13:07",
+      "end": "14:07",
+      "title": "Almuerzo planificado",
+      "category": "meals",
+      "layer": "primary",
+      "notes": "Respetar el tope definido."
+    },
+    {
+      "id": "sun-market-05",
+      "day": 0,
+      "sundayType": "market",
+      "start": "15:07",
+      "end": "17:07",
+      "title": "Bloque académico largo",
+      "category": "study",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "sun-market-06",
+      "day": 0,
+      "sundayType": "market",
+      "start": "17:22",
+      "end": "18:07",
+      "title": "Finanzas y planificación",
+      "category": "planning",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "sun-market-07",
+      "day": 0,
+      "sundayType": "market",
+      "start": "22:07",
+      "end": "22:37",
+      "title": "Conciliación del sueño",
+      "category": "sleep",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "sun-home-01",
+      "day": 0,
+      "sundayType": "home",
+      "start": "08:07",
+      "end": "09:07",
+      "title": "Inicio del domingo",
+      "category": "care",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "sun-home-02",
+      "day": 0,
+      "sundayType": "home",
+      "start": "09:37",
+      "end": "10:37",
+      "title": "Caminata larga",
+      "category": "exercise",
+      "layer": "primary",
+      "notes": "Música y luz natural."
+    },
+    {
+      "id": "sun-home-03",
+      "day": 0,
+      "sundayType": "home",
+      "start": "10:52",
+      "end": "12:07",
+      "title": "Limpieza profunda",
+      "category": "home",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "sun-home-04",
+      "day": 0,
+      "sundayType": "home",
+      "start": "12:07",
+      "end": "14:07",
+      "title": "Preparar y comer almuerzo",
+      "category": "meals",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "sun-home-05",
+      "day": 0,
+      "sundayType": "home",
+      "start": "15:07",
+      "end": "17:07",
+      "title": "Bloque académico largo",
+      "category": "study",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "sun-home-06",
+      "day": 0,
+      "sundayType": "home",
+      "start": "17:22",
+      "end": "18:07",
+      "title": "Finanzas y planificación",
+      "category": "planning",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "sun-home-07",
+      "day": 0,
+      "sundayType": "home",
+      "start": "19:37",
+      "end": "20:07",
+      "title": "Cena",
+      "category": "meals",
+      "layer": "primary",
+      "notes": ""
+    },
+    {
+      "id": "sun-home-08",
+      "day": 0,
+      "sundayType": "home",
+      "start": "22:07",
+      "end": "22:37",
+      "title": "Conciliación del sueño",
+      "category": "sleep",
+      "layer": "primary",
+      "notes": ""
+    }
+  ],
+  "minimums": [
+    {
+      "id": "fixed",
+      "label": "Compromisos fijos"
+    },
+    {
+      "id": "food",
+      "label": "Comida base y agua"
+    },
+    {
+      "id": "study",
+      "label": "Un bloque académico"
+    },
+    {
+      "id": "movement",
+      "label": "Movimiento breve"
+    },
+    {
+      "id": "hygiene",
+      "label": "Higiene y cierre"
+    }
+  ],
+  "meals": {
+    "breakfasts": [
+      {
+        "id": "eggs",
+        "name": "Huevos rápidos",
+        "components": [
+          "una porción de huevos",
+          "pan o tostadas",
+          "fruta si hay"
+        ],
+        "drink": "Agua, café o té",
+        "minutes": "rápido",
+        "satiety": "Alta"
+      },
+      {
+        "id": "tuna",
+        "name": "Atún práctico",
+        "components": [
+          "una porción completa",
+          "pan o galletas simples",
+          "limón"
+        ],
+        "drink": "Agua o café",
+        "minutes": "muy rápido",
+        "satiety": "Alta"
+      },
+      {
+        "id": "oats",
+        "name": "Avena completa",
+        "components": [
+          "avena",
+          "leche en polvo",
+          "fruta",
+          "porción de frutos secos"
+        ],
+        "drink": "La propia avena",
+        "minutes": "rápido",
+        "satiety": "Media-alta"
+      },
+      {
+        "id": "emergency",
+        "name": "Desayuno de emergencia",
+        "components": [
+          "leche",
+          "frutos secos",
+          "galletas simples"
+        ],
+        "drink": "Leche",
+        "minutes": "inmediato",
+        "satiety": "Media"
+      }
+    ],
+    "dinners": [
+      {
+        "id": "dinner-eggs",
+        "name": "Huevos",
+        "composition": "Huevos revueltos, tostadas o galletas y bebida."
+      },
+      {
+        "id": "dinner-tuna",
+        "name": "Atún",
+        "composition": "Porción completa, tostadas o galletas, limón y agua."
+      },
+      {
+        "id": "dinner-oats",
+        "name": "Avena",
+        "composition": "Avena con leche y una porción de frutos secos."
+      },
+      {
+        "id": "dinner-none",
+        "name": "Sin cena",
+        "composition": "Solo si no hay hambre real; nunca como castigo."
+      }
+    ],
+    "secondChoiceHierarchy": [
+      "Menestras o legumbres",
+      "Proteína no frita",
+      "Carne o guiso aceptable",
+      "Fritura flexible",
+      "Antojo externo planificado"
+    ],
+    "sundayRules": {
+      "market": "Almuerzo planificado con un tope personal.",
+      "home": "Usar huevos, avena, atún o una compra sencilla."
+    },
+    "storageRules": [
+      "Sin refrigeradora, no guardar alimentos cocidos ni latas abiertas.",
+      "Mantener secos y cerrados la avena, la leche en polvo y los frutos secos.",
+      "Comprar perecibles en cantidades pequeñas y consumir primero lo más maduro."
+    ]
+  },
+  "finances": {
+    "monthlyIncome": 1320,
+    "automaticSavings": 70,
+    "payments": [
+      {
+        "id": "pay-1",
+        "name": "Alojamiento",
+        "due": "1-3",
+        "amount": 340,
+        "type": "Fijo"
+      },
+      {
+        "id": "pay-2",
+        "name": "Pensión alimentaria",
+        "due": "Inicio de mes",
+        "amount": 300,
+        "type": "Fijo"
+      },
+      {
+        "id": "pay-3",
+        "name": "Herramienta de oficina",
+        "due": "5",
+        "amount": 18,
+        "type": "Suscripción"
+      },
+      {
+        "id": "pay-4",
+        "name": "Música",
+        "due": "7",
+        "amount": 14,
+        "type": "Suscripción"
+      },
+      {
+        "id": "pay-5",
+        "name": "Asistente digital",
+        "due": "14",
+        "amount": 68,
+        "type": "Suscripción"
+      },
+      {
+        "id": "pay-6",
+        "name": "Internet",
+        "due": "22",
+        "amount": 72,
+        "type": "Servicio"
+      },
+      {
+        "id": "pay-7",
+        "name": "Telefonía y transporte",
+        "due": "Durante el mes",
+        "amount": 96,
+        "type": "Variable comprometido"
+      }
+    ],
+    "bags": [
+      {
+        "id": "food",
+        "name": "Alimentación complementaria",
+        "budget": 150
+      },
+      {
+        "id": "hygiene",
+        "name": "Higiene y limpieza",
+        "budget": 35
+      },
+      {
+        "id": "leisure",
+        "name": "Gustos y salidas",
+        "budget": 30
+      },
+      {
+        "id": "university",
+        "name": "Universidad",
+        "budget": 28
+      },
+      {
+        "id": "unexpected",
+        "name": "Imprevistos",
+        "budget": 42
+      },
+      {
+        "id": "extra-savings",
+        "name": "Ahorro adicional",
+        "budget": 50
+      }
+    ]
+  },
+  "purchases": [
+    {
+      "id": "buy-1",
+      "product": "Atún en agua",
+      "perishability": "No perecible",
+      "frequency": "Mensual",
+      "quantity": "Compra moderada",
+      "referencePrice": "Precio por unidad",
+      "priority": "Alta",
+      "notes": "Consumir la lata completa al abrir."
+    },
+    {
+      "id": "buy-2",
+      "product": "Avena simple",
+      "perishability": "No perecible",
+      "frequency": "Mensual",
+      "quantity": "Un envase",
+      "referencePrice": "Comparar por kg",
+      "priority": "Alta",
+      "notes": "Envase seco y cerrado."
+    },
+    {
+      "id": "buy-3",
+      "product": "Leche en polvo",
+      "perishability": "No perecible",
+      "frequency": "Mensual",
+      "quantity": "Según consumo",
+      "referencePrice": "Comparar por 100 g",
+      "priority": "Media",
+      "notes": "Mantener seca."
+    },
+    {
+      "id": "buy-4",
+      "product": "Huevos",
+      "perishability": "Perecible",
+      "frequency": "Semanal",
+      "quantity": "Compra pequeña",
+      "referencePrice": "Mercado",
+      "priority": "Alta",
+      "notes": "No acumular."
+    },
+    {
+      "id": "buy-5",
+      "product": "Frutas resistentes",
+      "perishability": "Perecible",
+      "frequency": "Quincenal",
+      "quantity": "Compra pequeña",
+      "referencePrice": "Tope personal",
+      "priority": "Alta",
+      "notes": "Consumir primero lo más maduro."
+    },
+    {
+      "id": "buy-6",
+      "product": "Limón",
+      "perishability": "Perecible moderado",
+      "frequency": "Quincenal",
+      "quantity": "Según consumo",
+      "referencePrice": "Mercado",
+      "priority": "Media",
+      "notes": "Ajustar con el uso real."
+    },
+    {
+      "id": "buy-7",
+      "product": "Frutos secos",
+      "perishability": "No perecible",
+      "frequency": "Cada 5-8 semanas",
+      "quantity": "Porciones individuales",
+      "referencePrice": "Comparar por kg",
+      "priority": "Media",
+      "notes": "Separar la porción antes de comer."
+    }
+  ],
+  "exercise": {
+    "week": [
+      {
+        "day": 1,
+        "activity": "Caminata / activación",
+        "duration": "18 min"
+      },
+      {
+        "day": 2,
+        "activity": "Fuerza breve A",
+        "duration": "22 min"
+      },
+      {
+        "day": 3,
+        "activity": "Caminata + movilidad",
+        "duration": "18 min"
+      },
+      {
+        "day": 4,
+        "activity": "Fuerza breve B",
+        "duration": "28 min"
+      },
+      {
+        "day": 5,
+        "activity": "Caminata breve",
+        "duration": "18 min"
+      },
+      {
+        "day": 6,
+        "activity": "Fuerza completa A/B",
+        "duration": "32 min"
+      },
+      {
+        "day": 0,
+        "activity": "Caminata larga",
+        "duration": "40-50 min; domingo en casa"
+      }
+    ],
+    "routineA": [
+      {
+        "name": "Sentadilla a silla",
+        "sets": "2",
+        "reps": "8-12"
+      },
+      {
+        "name": "Zancada atrás con apoyo",
+        "sets": "2",
+        "reps": "6-9 por pierna"
+      },
+      {
+        "name": "Flexión contra pared",
+        "sets": "2",
+        "reps": "7-12"
+      },
+      {
+        "name": "Puente de glúteos",
+        "sets": "2",
+        "reps": "10-14"
+      },
+      {
+        "name": "Dead bug",
+        "sets": "2",
+        "reps": "6-9 por lado"
+      },
+      {
+        "name": "Elevación de talones",
+        "sets": "2",
+        "reps": "12-16"
+      }
+    ],
+    "routineB": [
+      {
+        "name": "Bisagra de cadera",
+        "sets": "2",
+        "reps": "10-13"
+      },
+      {
+        "name": "Sentadilla dividida con apoyo",
+        "sets": "2",
+        "reps": "6-9 por pierna"
+      },
+      {
+        "name": "Ángeles invertidos",
+        "sets": "2",
+        "reps": "7-10"
+      },
+      {
+        "name": "Flexión contra pared",
+        "sets": "2",
+        "reps": "8-12"
+      },
+      {
+        "name": "Bird-dog",
+        "sets": "2",
+        "reps": "6-9 por lado"
+      },
+      {
+        "name": "Plancha lateral en antebrazo",
+        "sets": "2",
+        "reps": "12-24 s por lado"
+      }
+    ],
+    "warnings": [
+      "Evitar burpees, planchas sobre manos y flexiones de suelo si aparece dolor de muñeca.",
+      "Trabajar a esfuerzo moderado y terminar con repeticiones posibles.",
+      "En baja energía, cambiar fuerza por 10-20 minutos de caminata y movilidad."
+    ]
+  },
+  "manual": {
+    "priorities": [
+      "Continuidad académica y compromisos fijos",
+      "Sueño, comida base, higiene y movimiento",
+      "Estabilidad mental y contacto social funcional",
+      "Investigación y titulación",
+      "Vida doméstica y administración"
+    ],
+    "blockTypes": [
+      {
+        "name": "Bloque corto",
+        "duration": "25-45 min",
+        "use": "Lectura, revisión, corrección o coordinación."
+      },
+      {
+        "name": "Bloque largo",
+        "duration": "80-105 min",
+        "use": "Programación, informe o entregable."
+      },
+      {
+        "name": "Transición",
+        "duration": "5-20 min",
+        "use": "Cambiar de actividad, volver o servir comida."
+      },
+      {
+        "name": "Colchón",
+        "duration": "Variable",
+        "use": "Imprevistos o recuperación semanal."
+      },
+      {
+        "name": "Cierre",
+        "duration": "10-20 min",
+        "use": "Higiene, equipos, agua y cierre del espacio."
+      }
+    ],
+    "rules": [
+      "Lo diario omitido no se recupera en doble.",
+      "Lo semanal puede reubicarse dentro de la misma semana.",
+      "Cerrar cada bloque anotando el siguiente paso.",
+      "Asignar bloques académicos por urgencia, impacto y dificultad.",
+      "No rediseñar toda la semana por un día difícil.",
+      "Modificar una sola variable si el sistema falla dos semanas."
+    ],
+    "rescue": [
+      "Asistir a compromisos fijos.",
+      "Comer lo básico y beber agua.",
+      "Hacer un bloque académico de 25-35 minutos.",
+      "Caminar o moverse 10-15 minutos.",
+      "Realizar higiene básica.",
+      "Proteger el sueño.",
+      "Lo omitido vence; no se duplica."
+    ]
+  }
+}

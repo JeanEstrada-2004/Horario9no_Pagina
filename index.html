@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f4f5f0">
+  <meta name="description" content="Panel semanal personal, privado y sin backend.">
+  <title>Semana clara · Panel personal</title>
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar al contenido</a>
+
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Ir a Inicio">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>
+          <strong>Semana clara</strong>
+          <small>Panel personal</small>
+        </span>
+      </a>
+
+      <nav class="nav-list">
+        <a href="#inicio" data-route="inicio"><span aria-hidden="true">⌂</span><span>Inicio</span></a>
+        <a href="#horario" data-route="horario"><span aria-hidden="true">▦</span><span>Horario</span></a>
+        <a href="#alimentacion" data-route="alimentacion"><span aria-hidden="true">◒</span><span>Alimentación</span></a>
+        <a href="#finanzas" data-route="finanzas"><span aria-hidden="true">◎</span><span>Finanzas</span></a>
+        <a href="#compras" data-route="compras"><span aria-hidden="true">□</span><span>Compras</span></a>
+        <a href="#ejercicio" data-route="ejercicio"><span aria-hidden="true">↗</span><span>Ejercicio</span></a>
+        <a href="#revision" data-route="revision"><span aria-hidden="true">✓</span><span>Revisión</span></a>
+        <a href="#manual" data-route="manual"><span aria-hidden="true">≡</span><span>Manual</span></a>
+        <a href="#configuracion" data-route="configuracion"><span aria-hidden="true">⚙</span><span>Configuración</span></a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <span class="privacy-dot" aria-hidden="true"></span>
+        <span>Datos solo en este dispositivo</span>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow" id="section-eyebrow">Panel semanal</p>
+          <h1 id="section-title">Inicio</h1>
+        </div>
+        <div class="topbar-actions">
+          <div class="clock-chip" aria-live="polite">
+            <span id="lima-date">—</span>
+            <strong id="lima-time">--:--</strong>
+            <small>Lima</small>
+          </div>
+          <button class="icon-button" id="amounts-toggle" type="button" aria-pressed="false" title="Ocultar montos">
+            <span aria-hidden="true">◉</span><span class="sr-only">Ocultar montos</span>
+          </button>
+          <button class="icon-button" id="theme-toggle" type="button" aria-pressed="false" title="Cambiar tema">
+            <span aria-hidden="true">◐</span><span class="sr-only">Cambiar tema</span>
+          </button>
+        </div>
+      </header>
+
+      <main id="main-content" tabindex="-1">
+        <section class="page active" id="inicio" data-page>
+          <div class="hero-grid">
+            <article class="now-card category-neutral" id="now-card">
+              <div class="card-kicker">
+                <span class="live-dot" aria-hidden="true"></span>
+                <span>Ahora</span>
+                <span class="layer-badge" id="current-layer">Actividad principal</span>
+              </div>
+              <div id="current-activity" class="activity-feature">
+                <p class="empty-message">Cargando la agenda…</p>
+              </div>
+              <div class="progress-track" id="current-progress-track" role="progressbar" aria-label="Progreso de la actividad actual" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <span id="current-progress"></span>
+              </div>
+              <div class="now-footer">
+                <div>
+                  <span>Siguiente</span>
+                  <strong id="next-title">—</strong>
+                </div>
+                <time id="next-time">—</time>
+              </div>
+            </article>
+
+            <aside class="today-summary card">
+              <div class="card-heading">
+                <div>
+                  <p class="eyebrow">Pulso del día</p>
+                  <h2 id="today-label">Hoy</h2>
+                </div>
+                <span class="quiet-badge" id="today-count">0 bloques</span>
+              </div>
+              <dl class="metric-list">
+                <div><dt>Primer bloque</dt><dd id="day-start">—</dd></div>
+                <div><dt>Último bloque</dt><dd id="day-end">—</dd></div>
+                <div><dt>Movimiento</dt><dd id="today-exercise">—</dd></div>
+              </dl>
+              <button class="button button-rescue" id="rescue-toggle" type="button" aria-pressed="false">
+                <span aria-hidden="true">+</span>
+                Activar modo rescate
+              </button>
+            </aside>
+          </div>
+
+          <div class="rescue-panel" id="rescue-panel" hidden>
+            <div>
+              <p class="eyebrow">Plan mínimo para hoy</p>
+              <h2>Modo rescate</h2>
+              <p>No modifica ni borra el horario normal. Se desactiva al cambiar de día.</p>
+            </div>
+            <ol id="rescue-list"></ol>
+          </div>
+
+          <div class="dashboard-grid">
+            <article class="card agenda-card">
+              <div class="card-heading">
+                <div>
+                  <p class="eyebrow">Secuencia</p>
+                  <h2>Agenda de hoy</h2>
+                </div>
+                <a class="text-link" href="#horario">Ver horario <span aria-hidden="true">→</span></a>
+              </div>
+              <div id="today-agenda" class="timeline"></div>
+            </article>
+
+            <aside class="stack">
+              <article class="card">
+                <div class="card-heading">
+                  <div>
+                    <p class="eyebrow">Base operativa</p>
+                    <h2>Mínimos del día</h2>
+                  </div>
+                  <span class="completion-count" id="minimums-count">0/0</span>
+                </div>
+                <div id="minimums-list" class="check-list"></div>
+              </article>
+
+              <article class="card quick-card">
+                <p class="eyebrow">Accesos rápidos</p>
+                <div class="quick-links">
+                  <a href="#alimentacion"><span aria-hidden="true">◒</span><span><strong>Elegir comida</strong><small>Banco y constructor</small></span></a>
+                  <a href="#finanzas"><span aria-hidden="true">◎</span><span><strong>Registrar gasto</strong><small>Actualizar bolsas</small></span></a>
+                  <a href="#revision"><span aria-hidden="true">✓</span><span><strong>Cerrar semana</strong><small>Un único ajuste</small></span></a>
+                </div>
+              </article>
+            </aside>
+          </div>
+        </section>
+
+        <section class="page" id="horario" data-page hidden>
+          <div class="page-intro">
+            <div>
+              <p class="eyebrow">Una sola fuente de datos</p>
+              <h2>Distribución semanal</h2>
+              <p>Las actividades secundarias aparecen junto al bloque principal, sin sustituirlo.</p>
+            </div>
+            <div class="segmented" role="group" aria-label="Vista del horario">
+              <button type="button" data-schedule-view="week" aria-pressed="true">Semana</button>
+              <button type="button" data-schedule-view="day" aria-pressed="false">Día</button>
+              <button type="button" data-schedule-view="agenda" aria-pressed="false">Agenda</button>
+            </div>
+          </div>
+
+          <div class="schedule-toolbar card">
+            <label>
+              <span>Día visible</span>
+              <select id="schedule-day">
+                <option value="1">Lunes</option><option value="2">Martes</option>
+                <option value="3">Miércoles</option><option value="4">Jueves</option>
+                <option value="5">Viernes</option><option value="6">Sábado</option>
+                <option value="0">Domingo</option>
+              </select>
+            </label>
+            <div class="sunday-inline" id="sunday-inline">
+              <span>Domingo actual</span>
+              <strong id="sunday-current">—</strong>
+            </div>
+            <div class="legend" id="schedule-legend" aria-label="Leyenda de categorías"></div>
+          </div>
+
+          <div id="schedule-view" class="schedule-container" aria-live="polite"></div>
+        </section>
+
+        <section class="page" id="alimentacion" data-page hidden>
+          <div class="page-intro">
+            <div>
+              <p class="eyebrow">Decidir sin contar calorías</p>
+              <h2>Alimentación práctica</h2>
+              <p>Opciones por tiempo, saciedad y disponibilidad, pensadas para conservación sin refrigeradora.</p>
+            </div>
+          </div>
+
+          <div class="two-column">
+            <article class="card">
+              <div class="card-heading">
+                <div><p class="eyebrow">Combinar componentes</p><h2>Constructor de desayuno</h2></div>
+              </div>
+              <form id="breakfast-builder" class="builder-form">
+                <fieldset>
+                  <legend>Base principal</legend>
+                  <label><input type="radio" name="base" value="2 huevos" checked> 2 huevos</label>
+                  <label><input type="radio" name="base" value="Avena con leche"> Avena con leche</label>
+                  <label><input type="radio" name="base" value="1 lata de atún"> 1 lata de atún</label>
+                </fieldset>
+                <fieldset>
+                  <legend>Acompañamiento</legend>
+                  <label><input type="checkbox" name="extra" value="pan o tostadas"> Pan o tostadas</label>
+                  <label><input type="checkbox" name="extra" value="fruta disponible"> Fruta disponible</label>
+                  <label><input type="checkbox" name="extra" value="frutos secos"> Frutos secos</label>
+                </fieldset>
+                <label class="field">
+                  <span>Bebida</span>
+                  <select name="drink"><option>Agua</option><option>Café</option><option>Té</option><option>Leche</option></select>
+                </label>
+              </form>
+              <div class="result-callout" id="breakfast-result" aria-live="polite"></div>
+            </article>
+
+            <article class="card">
+              <div class="card-heading">
+                <div><p class="eyebrow">Orden de decisión</p><h2>¿Qué segundo elegir?</h2></div>
+              </div>
+              <ol class="ranked-list" id="second-hierarchy"></ol>
+              <div class="note-box">
+                <strong>Regla base</strong>
+                <p>Una elección especial no convierte todo el día en “día libre”.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="section-block">
+            <div class="section-heading"><div><p class="eyebrow">Opciones listas</p><h2>Banco de desayunos</h2></div></div>
+            <div class="card-grid" id="breakfast-bank"></div>
+          </div>
+          <div class="section-block">
+            <div class="section-heading"><div><p class="eyebrow">Cierre del día</p><h2>Cenas de respaldo</h2></div></div>
+            <div class="card-grid" id="dinner-bank"></div>
+          </div>
+          <article class="card rules-card">
+            <div><p class="eyebrow">Sin refrigeradora</p><h2>Conservación segura</h2></div>
+            <ul id="storage-rules"></ul>
+          </article>
+        </section>
+
+        <section class="page" id="finanzas" data-page hidden>
+          <div class="page-intro">
+            <div>
+              <p class="eyebrow">Visibilidad, no culpa</p>
+              <h2>Finanzas del mes</h2>
+              <p>Registra gastos y observa cuánto queda por categoría. Los datos se guardan solo en este navegador.</p>
+            </div>
+            <button class="button button-primary" type="button" id="open-expense-form">+ Registrar gasto</button>
+          </div>
+
+          <div class="finance-summary" id="finance-summary"></div>
+          <div class="two-column finance-columns">
+            <article class="card">
+              <div class="card-heading">
+                <div><p class="eyebrow">Presupuesto variable</p><h2>Bolsas del mes</h2></div>
+              </div>
+              <div id="finance-bags" class="budget-list"></div>
+            </article>
+            <article class="card">
+              <div class="card-heading">
+                <div><p class="eyebrow">Compromisos</p><h2>Calendario de pagos</h2></div>
+              </div>
+              <div id="payments-list" class="payment-list"></div>
+            </article>
+          </div>
+          <article class="card">
+            <div class="card-heading">
+              <div><p class="eyebrow">Movimientos locales</p><h2>Gastos registrados</h2></div>
+              <button class="text-button" id="clear-expenses" type="button">Limpiar mes actual</button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Fecha</th><th>Descripción</th><th>Categoría</th><th class="numeric">Monto</th><th></th></tr></thead>
+                <tbody id="expenses-table"></tbody>
+              </table>
+            </div>
+            <p class="empty-message" id="expenses-empty">Todavía no hay gastos registrados.</p>
+          </article>
+        </section>
+
+        <section class="page" id="compras" data-page hidden>
+          <div class="page-intro">
+            <div>
+              <p class="eyebrow">Compra con intención</p>
+              <h2>Lista de compras</h2>
+              <p>Filtra por prioridad o conservación y marca lo que ya está resuelto.</p>
+            </div>
+          </div>
+          <div class="filter-bar card">
+            <label class="search-field"><span class="sr-only">Buscar producto</span><input id="purchase-search" type="search" placeholder="Buscar producto…"></label>
+            <label><span class="sr-only">Filtrar por prioridad</span><select id="purchase-priority"><option value="">Todas las prioridades</option><option>Alta</option><option>Media</option><option>Baja</option></select></label>
+            <label><span class="sr-only">Filtrar por perecibilidad</span><select id="purchase-perishability"><option value="">Todo tipo</option><option value="perecible">Perecibles</option><option value="no perecible">No perecibles</option></select></label>
+          </div>
+          <div class="table-wrap card table-card">
+            <table>
+              <thead><tr><th>Comprado</th><th>Producto</th><th>Frecuencia</th><th>Cantidad</th><th>Referencia</th><th>Perecibilidad</th><th>Prioridad</th><th>Notas</th></tr></thead>
+              <tbody id="purchases-table"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="page" id="ejercicio" data-page hidden>
+          <div class="page-intro">
+            <div>
+              <p class="eyebrow">Técnica antes que velocidad</p>
+              <h2>Movimiento de la semana</h2>
+              <p>Fuerza sin equipo, caminatas y una alternativa más amable para los días de baja energía.</p>
+            </div>
+            <button class="button button-primary" id="exercise-done" type="button">Marcar sesión de hoy</button>
+          </div>
+          <div id="exercise-week" class="week-strip"></div>
+          <div class="two-column">
+            <article class="card routine-card"><div class="card-heading"><div><p class="eyebrow">Rutina A</p><h2>Base y empuje</h2></div></div><div id="routine-a"></div></article>
+            <article class="card routine-card"><div class="card-heading"><div><p class="eyebrow">Rutina B</p><h2>Bisagra y estabilidad</h2></div></div><div id="routine-b"></div></article>
+          </div>
+          <article class="card warning-card">
+            <div><p class="eyebrow">Adaptación segura</p><h2>Muñeca y baja energía</h2></div>
+            <ul id="exercise-warnings"></ul>
+          </article>
+        </section>
+
+        <section class="page" id="revision" data-page hidden>
+          <div class="page-intro">
+            <div>
+              <p class="eyebrow">30-45 minutos</p>
+              <h2>Revisión semanal</h2>
+              <p>Observa la semana sin castigo y elige un solo ajuste para la siguiente.</p>
+            </div>
+          </div>
+          <form id="review-form" class="review-form card">
+            <div class="review-grid">
+              <label class="field"><span>Sueño promedio (horas)</span><input name="sleep" type="number" min="0" max="24" step="0.1"></label>
+              <label class="field"><span>Energía (1-10)</span><input name="energy" type="number" min="1" max="10"></label>
+              <label class="field"><span>Bloques cortos</span><input name="shortBlocks" type="number" min="0"></label>
+              <label class="field"><span>Bloques largos</span><input name="longBlocks" type="number" min="0"></label>
+              <label class="field"><span>Sesiones de ejercicio</span><input name="exercise" type="number" min="0"></label>
+              <label class="field"><span>Gasto variable</span><input name="variableSpend" type="number" min="0" step="0.01"></label>
+              <label class="field"><span>Ahorro</span><input name="savings" type="number" min="0" step="0.01"></label>
+              <label class="field span-2"><span>Problema principal</span><textarea name="mainProblem" rows="3" maxlength="300"></textarea></label>
+              <label class="field span-2 focus-field"><span>Un único ajuste para la semana siguiente</span><textarea name="oneAdjustment" rows="3" maxlength="300" required></textarea></label>
+            </div>
+            <div class="form-footer">
+              <span id="review-status" role="status"></span>
+              <button class="button button-primary" type="submit">Guardar revisión</button>
+            </div>
+          </form>
+          <div class="section-heading"><div><p class="eyebrow">Historial local</p><h2>Revisiones guardadas</h2></div></div>
+          <div id="review-history" class="review-history"></div>
+        </section>
+
+        <section class="page" id="manual" data-page hidden>
+          <div class="page-intro">
+            <div>
+              <p class="eyebrow">La lógica detrás del panel</p>
+              <h2>Manual y reglas</h2>
+              <p>Consulta aquí qué proteger, cómo elegir un bloque y qué adaptar cuando la semana cambia.</p>
+            </div>
+          </div>
+          <div class="manual-layout">
+            <aside class="manual-index card">
+              <a href="#manual" data-manual-target="manual-priorities">Prioridades</a>
+              <a href="#manual" data-manual-target="manual-blocks">Tipos de bloque</a>
+              <a href="#manual" data-manual-target="manual-rules">Reglas de adaptación</a>
+              <a href="#manual" data-manual-target="manual-rescue">Modo rescate</a>
+            </aside>
+            <div class="manual-content">
+              <article class="card" id="manual-priorities"><p class="eyebrow">Orden de protección</p><h2>Prioridades</h2><ol id="priorities-list" class="principle-list"></ol></article>
+              <article class="card" id="manual-blocks"><p class="eyebrow">Duración y uso</p><h2>Tipos de bloque</h2><div id="block-types" class="definition-grid"></div></article>
+              <article class="card" id="manual-rules"><p class="eyebrow">Flexibilidad con límites</p><h2>Reglas de adaptación</h2><ul id="manual-rules-list" class="rule-list"></ul></article>
+              <article class="card rescue-reference" id="manual-rescue"><p class="eyebrow">Cuando el día se desordena</p><h2>Secuencia de rescate</h2><ol id="manual-rescue-list"></ol></article>
+            </div>
+          </div>
+        </section>
+
+        <section class="page" id="configuracion" data-page hidden>
+          <div class="page-intro">
+            <div>
+              <p class="eyebrow">Privacidad y respaldo</p>
+              <h2>Configuración</h2>
+              <p>Importa tus datos personales, exporta una copia o elimina por completo la información local.</p>
+            </div>
+          </div>
+
+          <div class="settings-grid">
+            <article class="card">
+              <p class="eyebrow">Datos personales</p>
+              <h2>Importar y respaldar</h2>
+              <p>El archivo se valida antes de guardarse. Ningún dato se envía a un servidor.</p>
+              <div class="button-row">
+                <label class="button button-primary file-button">Importar JSON<input id="data-import" type="file" accept=".json,application/json"></label>
+                <button class="button button-secondary" id="data-export" type="button">Exportar respaldo completo</button>
+                <button class="button button-ghost" id="restore-example" type="button">Restaurar ejemplo</button>
+              </div>
+              <p class="status-message" id="import-status" role="status"></p>
+            </article>
+
+            <article class="card">
+              <p class="eyebrow">Domingos alternados</p>
+              <h2>Mercado o casa</h2>
+              <div class="settings-fields">
+                <label class="field"><span>Modo</span><select id="sunday-mode"><option value="auto">Alternancia automática</option><option value="market">Siempre mercado</option><option value="home">Siempre en casa</option></select></label>
+                <label class="field"><span>Fecha inicial</span><input id="sunday-start-date" type="date"></label>
+                <label class="field"><span>Tipo en la fecha inicial</span><select id="sunday-start-type"><option value="home">En casa</option><option value="market">Mercado</option></select></label>
+              </div>
+              <p class="status-message">La alternancia cambia cada 14 días y se guarda en este dispositivo.</p>
+            </article>
+
+            <article class="card privacy-card">
+              <p class="eyebrow">Importante</p>
+              <h2>Un repositorio público también publica sus archivos</h2>
+              <p>Los datos personales no deben guardarse dentro de este proyecto. Impórtalos desde la aplicación para que permanezcan en <code>localStorage</code>.</p>
+            </article>
+
+            <article class="card danger-card">
+              <p class="eyebrow">Zona de borrado</p>
+              <h2>Eliminar datos locales</h2>
+              <p>Quita importaciones, gastos, estados, compras y revisiones de este navegador. Esta acción no puede deshacerse.</p>
+              <button class="button button-danger" id="delete-local-data" type="button">Eliminar todo del dispositivo</button>
+            </article>
+          </div>
+
+          <article class="card schema-card">
+            <p class="eyebrow">Formato aceptado</p>
+            <h2>Campos mínimos de una actividad</h2>
+            <div class="code-line"><code>id · day · start · end · title · category · layer · notes</code></div>
+            <p>Consulta <a href="./data/personal-data.template.json" download>la plantilla JSON documentada</a> para preparar tu archivo.</p>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <dialog id="expense-dialog">
+    <form method="dialog" class="dialog-form" id="expense-form">
+      <div class="dialog-heading">
+        <div><p class="eyebrow">Nuevo movimiento</p><h2>Registrar gasto</h2></div>
+        <button class="icon-button" type="button" data-dialog-close aria-label="Cerrar">×</button>
+      </div>
+      <label class="field"><span>Fecha</span><input name="date" type="date" required></label>
+      <label class="field"><span>Descripción</span><input name="description" maxlength="100" required></label>
+      <label class="field"><span>Categoría</span><select name="category" id="expense-category" required></select></label>
+      <label class="field"><span>Monto</span><input name="amount" type="number" min="0.01" step="0.01" required></label>
+      <label class="field"><span>Nota (opcional)</span><textarea name="notes" rows="2" maxlength="160"></textarea></label>
+      <div class="dialog-actions">
+        <button class="button button-secondary" type="button" data-dialog-close>Cancelar</button>
+        <button class="button button-primary" id="save-expense" value="default">Guardar gasto</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <iframe id="example-data-frame" src="./data/example-data.json" title="Carga local de datos de ejemplo" hidden></iframe>
+
+  <script src="./assets/js/storage.js"></script>
+  <script src="./assets/js/clock.js"></script>
+  <script src="./assets/js/schedule.js"></script>
+  <script src="./assets/js/finances.js"></script>
+  <script src="./assets/js/meals.js"></script>
+  <script src="./assets/js/import-export.js"></script>
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>

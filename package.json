@@ -1,0 +1,10 @@
+{
+  "name": "semana-clara",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Panel semanal personal, estático y sin backend.",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "check": "node --check assets/js/storage.js && node --check assets/js/clock.js && node --check assets/js/schedule.js && node --check assets/js/finances.js && node --check assets/js/meals.js && node --check assets/js/import-export.js && node --check assets/js/app.js"
+  }
+}
